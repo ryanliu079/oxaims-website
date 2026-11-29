@@ -1825,6 +1825,7 @@ body .upcoming-partners .cbc-logo { width:104px; }
 @media(max-width:760px) { body .upcoming-partners .cbc-logo { width:68px; } }
 /* Past events: a recap card with the team builds. */
 body .past-card { background:#f6f3ea; }
+body .past-card + .past-card { margin-top:16px; }
 body .past-builds { list-style:none; margin:16px 0; padding:0; display:flex; flex-wrap:wrap; gap:8px; }
 body .past-builds li { padding:6px 12px; border-radius:999px; background:#fff; border:1px solid #171b3f1f; font-size:15px; color:#2f3247; }
 body .upcoming-body .past-link { display:inline-flex; margin-top:16px; font-size:16px; }
@@ -1846,6 +1847,10 @@ body .past-card .past-photos { grid-column:1 / -1; display:grid; grid-template-c
 body .past-photos figure { margin:0; overflow:hidden; border-radius:4px; background:#e9e4d8; aspect-ratio:4 / 3.4; }
 body .past-photos figure.is-tall { aspect-ratio:auto; }
 body .past-photos img { display:block; width:100%; height:100%; object-fit:cover; }
+body .past-card .past-photos-four { grid-template-columns:1fr 1fr 1fr 1.6fr; }
+@media(max-width:900px) and (min-width:761px) { body .past-card .past-photos.past-photos-four { grid-template-columns:repeat(2,1fr); } }
+body .past-card .past-photos.past-photos-two { grid-template-columns:1fr 1fr; }
+@media(min-width:761px) { body .past-card .past-photos-two figure { aspect-ratio:4 / 3; } }
 @media(max-width:900px) and (min-width:761px) { body .past-card .past-photos { grid-template-columns:repeat(3,1fr); } body .past-photos figure,body .past-photos figure.is-tall { aspect-ratio:4 / 3; } }
 @media(max-width:760px) {
  body .past-card .past-photos { display:flex; gap:10px; margin:22px -20px 0; padding:0 20px 6px; overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:none; -webkit-overflow-scrolling:touch; }
