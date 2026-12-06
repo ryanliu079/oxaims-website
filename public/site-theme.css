@@ -1863,3 +1863,12 @@ body .past-card .past-photos.past-photos-two { grid-template-columns:1fr 1fr; }
  body .past-card .upcoming-body>.upcoming-meta,body .past-card .upcoming-body>h3 { order:0; }
  body .past-card .past-photos { order:1; margin-top:4px; margin-bottom:12px; }
 }
+/* Three square photos on a recap card. */
+body .past-card .past-photos.past-photos-three { grid-template-columns:repeat(3,1fr); }
+body .past-card .past-photos-three figure { aspect-ratio:1 / 1; }
+@media(max-width:760px) { body .past-card .past-photos-three figure { flex-basis:72%; aspect-ratio:1 / 1; } }
+/* Upcoming list with nothing on it yet. */
+body .upcoming-empty { margin:0; padding:26px 30px; background:#fbf9f4; border:1px dashed #171b3f33; border-radius:3px; font-size:17px; line-height:1.6; color:#383b4f; }
+@media(max-width:760px) { body .upcoming-empty { padding:20px; font-size:16px; } }
+body .upcoming-empty { width:100%; max-width:none; box-sizing:border-box; }
+body .past-card .upcoming-body p:not(.upcoming-meta) + p { margin-top:12px; }
