@@ -1872,3 +1872,26 @@ body .upcoming-empty { margin:0; padding:26px 30px; background:#fbf9f4; border:1
 @media(max-width:760px) { body .upcoming-empty { padding:20px; font-size:16px; } }
 body .upcoming-empty { width:100%; max-width:none; box-sizing:border-box; }
 body .past-card .upcoming-body p:not(.upcoming-meta) + p { margin-top:12px; }
+/* Team: operations and projects groups, role descriptions and open roles. */
+body .committee + .committee { padding-top:0; }
+body .committee-heading { margin-bottom:26px; }
+body .committee-heading p { margin:6px 0 0; color:#55586b; }
+body .committee-card .committee-role { font-weight:600; letter-spacing:.02em; color:#5c4a33; }
+body .committee-card .committee-desc { margin-top:10px; font-size:15px; line-height:1.55; letter-spacing:0; color:#4a4d60; }
+body .committee-card.is-open { background:transparent; border-style:dashed; border-color:#171b3f40; }
+body .committee-card.is-open .committee-photo { background:#efeadf; border:1px dashed #171b3f33; }
+body .committee-card.is-open .committee-photo span { color:#a58a5c; font-weight:400; }
+body .committee-card.is-open h3 { color:#6a6d80; font-style:italic; }
+body .committee-apply { display:inline-flex; margin-top:12px; font-size:15px; }
+@media (max-width:560px) {
+ body .committee-card .committee-role { font-size:12px; line-height:1.3; }
+ body .committee-card .committee-desc { display:none; }
+ body .committee-apply { font-size:12.5px; margin-top:6px; }
+ body .committee-heading { margin-bottom:16px; }
+}
+body .committee-apply .apply-short { display:none; }
+@media (max-width:560px) {
+ body .committee-apply .apply-long { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+ body .committee-apply .apply-short { display:inline; }
+ body .committee-apply { white-space:nowrap; }
+}
