@@ -1897,3 +1897,7 @@ body .committee-apply .apply-short { display:none; }
 }
 /* Names with a long word shrink a touch on phones so they stay inside the card. */
 @media (max-width:560px) { body .committee-card h3.long-name { font-size:13.5px; } }
+/* Contact: welfare and complaints panel, full width below the contact cards. */
+body .welfare-grid { grid-template-columns:1fr; padding-top:0; }
+body .welfare-grid .welfare-button { margin-top:24px; }
+body .welfare-grid p a { color:var(--text); text-decoration:underline; text-underline-offset:3px; overflow-wrap:anywhere; }
