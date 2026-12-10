@@ -1895,3 +1895,5 @@ body .committee-apply .apply-short { display:none; }
  body .committee-apply .apply-short { display:inline; }
  body .committee-apply { white-space:nowrap; }
 }
+/* Names with a long word shrink a touch on phones so they stay inside the card. */
+@media (max-width:560px) { body .committee-card h3.long-name { font-size:13.5px; } }
