@@ -1901,3 +1901,5 @@ body .committee-apply .apply-short { display:none; }
 body .welfare-grid { grid-template-columns:1fr; padding-top:0; }
 body .welfare-grid .welfare-button { margin-top:24px; }
 body .welfare-grid p a { color:var(--text); text-decoration:underline; text-underline-offset:3px; overflow-wrap:anywhere; }
+body .welfare-grid .welfare-docs-title { margin-top:32px; font-weight:600; color:var(--text); }
+body .welfare-docs { list-style:none; margin:12px 0 0; padding:0; display:flex; flex-wrap:wrap; gap:10px 28px; }
